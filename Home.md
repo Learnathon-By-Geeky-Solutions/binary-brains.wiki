@@ -7,7 +7,7 @@ Welcome to the **Binary-Brains** e-commerce platform project! This project is be
 **Team Name**: **Binary-Brains**  
 We are a group of passionate developers working together to build impactful solutions. We focus on creating a robust e-commerce platform that integrates modern technologies and offers an exceptional user experience.
 
-### Team Members:
+### Team Information:
 - **Emran** (Team Leader)
 - **Md. Rifatul Islam** (Team Member)
 - **FI Pranto** (Team Member)
