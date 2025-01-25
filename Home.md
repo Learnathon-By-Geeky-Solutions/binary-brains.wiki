@@ -1,5 +1,4 @@
-# Binary-Brains - E-commerce Platform
-
+# Welcome to the **Binary-Brains** Wiki
 Welcome to the **Binary-Brains** e-commerce platform project! This project is being developed by our team to create a seamless and secure e-commerce experience using **ASP.NET Core**.
 
 ## About the Team
