@@ -1,1 +1,1 @@
-Welcome to the binary-brains wiki!
+# Welcome to the binary-brains wiki!
