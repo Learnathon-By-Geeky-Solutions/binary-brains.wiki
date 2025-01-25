@@ -7,11 +7,12 @@ Welcome to the **Binary-Brains** e-commerce platform project! This project is be
 **Team Name**: **Binary-Brains**  
 We are a group of passionate developers working together to build impactful solutions. We focus on creating a robust e-commerce platform that integrates modern technologies and offers an exceptional user experience.
 
-### Team Information:
-- **Emran** (Team Leader)
-- **Md. Rifatul Islam** (Team Member)
-- **FI Pranto** (Team Member)
-- **Mashrief Bin Zulfiquer** (Mentor)
+| Name            | Role         | GitHub Username  |
+|-----------------|--------------|------------------|
+| Md Emran Hossen | Team Leader  | [Md-EmranHossen](https://github.com/Md-EmranHossen) |
+| Md Rifatul      | Member       | [md-rifatul](https://github.com/md-rifatul)         |
+| FI Pranto       | Member       | [FI-Pranto](https://github.com/FI-Pranto)           |
+| Mashrief Bin Zulfiquer       | Mentor       | [mashrief](https://github.com/mashrief)   
 
 ## Project Summary
 
