@@ -2,7 +2,7 @@
 
 - 🏠 **[Home](home)**  
 
-- 📢 **[Communication Policy](communication-policy)**  
+- 📢 **[Introduction](introduction)**  
 
 - 📊 **[Grading Policy Overview](grading-policy-overview)**  
   - ✅ **[Sonar Cloud](sonar-cloud)**  
