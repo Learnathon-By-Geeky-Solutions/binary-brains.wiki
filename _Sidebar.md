@@ -1,6 +1,6 @@
 # 🌐 Table of Contents
 
-- 🏠 **[Home](1. Home)**  
+- 🏠 **[Home](home)**  
 
 - 📢 **[Communication Policy](communication-policy)**  
 
