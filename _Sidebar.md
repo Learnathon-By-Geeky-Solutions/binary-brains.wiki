@@ -2,17 +2,17 @@
 
 - 🏠 **[Home](home)**  
 
-- 📢 **[Introduction](introduction)**  
-
-- 📊 **[Grading Policy Overview](grading-policy-overview)**  
-  - ✅ **[Sonar Cloud](sonar-cloud)**  
-  - 💬 **[Discord Activity](discord-activity)**  
-  - 🤝 **[Soft Skills](soft-skills)**
-  - ⭐ **[Bonus](Bonus-Scoring-Criteria)**
-
-
-- 🛠️ **[Useful Tools](useful-tools)**  
-
-- 📐 **[Best Practices](best-practices)**  
-
-- 📜 **[Licensing Guidelines](licensing-guidelines)**  
+- 👋 **[Introduction](introduction)**  
+- 📐 **[Architecture](architecture)**  
+- ✨ **[Features](features)** 
+- 🛠️ **[Installation Guide](installation-guide)**
+- 🗄️ **[Database Design](database-design)**
+- 📝 **[API Documentation](api-documentation)**
+- 🎨 **[UI UX Design](ui-ux-design)**
+- 🧪 **[Testing](testing)**
+- 🖥️ **[Deployment Guide](development-guide)**
+- 🤝 **[Contributing](contributing)**
+- 🔑 **[License](license)**
+- 🛣️ **[Roadmap](Roadmap)**
+- ❓ **[FAQs](faqs)**
+- 📅 **[Changelog](changelog)**
