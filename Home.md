@@ -19,5 +19,3 @@ Our **E-commerce Platform** is designed to:
 - Provide a user-friendly experience for customers to browse and purchase products.
 - Enable admins to manage products, orders, and customer interactions efficiently.
 - Integrate secure payment options for smooth transactions.
-
-The project is built using **ASP.NET Core**, **SQL Server**, and **Stripe/PayPal** for payment integration.
