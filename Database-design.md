@@ -8,6 +8,7 @@ This document provides an overview of the database schema for the system, includ
 
 
 ![FISchema drawio (1)](https://github.com/user-attachments/assets/c5d7f775-4247-4d58-99d3-9a30af284ac7)
+<p align="center">Fig 1: Schema Diagram for E-Commerce Platform</p>
 
 The diagram represents the database schema for an e-commerce system, illustrating key entities such as Users, Products, Orders, and Carts. It defines the relationships between these entities, ensuring efficient data management for handling user interactions, product inventory, and order processing.
 
