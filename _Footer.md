@@ -1,4 +1,3 @@
-### binary-brains
 🔗 **Links**:  [Repo](https://github.com/YourRepositoryLink),
 [Demo](https://YourLiveDemoLink.com),
 [Docs](https://github.com/YourRepositoryLink/wiki)
