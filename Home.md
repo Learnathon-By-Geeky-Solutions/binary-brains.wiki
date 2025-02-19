@@ -1,11 +1,31 @@
-# Welcome to the **Binary-Brains** Wiki
-Welcome to the **Binary-Brains** e-commerce platform project! This project is being developed by our team to create a seamless and secure e-commerce experience using **ASP.NET Core**.
+# 🛒 E-Commerce System
 
-## About the Team
+**Welcome to the official wiki of our E-Commerce System, developed as part of Learnathon 3.0!**
 
-**Team Name**: **Binary-Brains**  
-We are a group of passionate developers working together to build impactful solutions. We focus on creating a robust e-commerce platform that integrates modern technologies and offers an exceptional user experience.
+## 🚀 Project Overview
+Our E-Commerce System is a web-based application that facilitates seamless online shopping experiences. Built using **.NET** for the backend and modern frontend technologies, this platform supports product browsing, user authentication, order management, and secure payments.
 
+## 🎯 Key Features
+✅ **User Authentication** – Register, login, and manage accounts  
+✅ **Product Management** – Add, edit, and categorize products  
+✅ **Shopping Cart & Checkout** – Add to cart, apply discounts, and place orders  
+✅ **Order Tracking** – View order status and history  
+✅ **Secure Payments** – Integration with popular payment gateways  
+✅ **Admin Dashboard** – Manage users, products, and sales reports  
+
+## 🏗️ Tech Stack
+- **Backend:** ASP.NET Core  
+- **Frontend:** React.js   
+- **Database:** SQL Server 
+- **Authentication:** Identity Framework  
+- **Payment Integration:** PayPal  
+
+## 📁 Repository Structure
+```
+
+```
+
+## 👨‍💻 Team Members and Mentor
 | Name            | Role         | GitHub Username  |
 |-----------------|--------------|------------------|
 | Md Emran Hossen | Team Leader  | [Md-EmranHossen](https://github.com/Md-EmranHossen) |
@@ -13,9 +33,18 @@ We are a group of passionate developers working together to build impactful solu
 | FI Pranto       | Member       | [FI-Pranto](https://github.com/FI-Pranto)           |
 | Mashrief Bin Zulfiquer       | Mentor       | [mashrief](https://github.com/mashrief)   
 
-## Project Summary
+## 📌 How to Get Started
+1️⃣ Clone the repository  
+```bash
+git clone https://github.com/your-repo.git
+```  
+2️⃣ Set up the backend and frontend  
+3️⃣ Configure the database  
+4️⃣ Run the project locally  
 
-Our **E-commerce Platform** is designed to:
-- Provide a user-friendly experience for customers to browse and purchase products.
-- Enable admins to manage products, orders, and customer interactions efficiently.
-- Integrate secure payment options for smooth transactions.
+For detailed setup, visit [Installation Guide](link-to-installation page).  
+
+## 📜 Documentation
+📖 [Installation Guide](link)  
+📖 [API Endpoints](link)  
+📖 [Database Schema](link)  
