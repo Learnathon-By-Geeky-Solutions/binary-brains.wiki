@@ -26,7 +26,7 @@ Our E-Commerce System is a web-based application that facilitates seamless onlin
 ```
 
 ## 👨‍💻 Team Members and Mentor
-**Binary-Brains **
+**Team: binary-brains**
 | Name            | Role         | GitHub Username  |
 |-----------------|--------------|------------------|
 | Md Emran Hossen | Team Leader  | [Md-EmranHossen](https://github.com/Md-EmranHossen) |
@@ -37,7 +37,7 @@ Our E-Commerce System is a web-based application that facilitates seamless onlin
 ## 📌 How to Get Started
 1️⃣ Clone the repository  
 ```bash
-git clone https://github.com/your-repo.git
+git clone https://github.com/Learnathon-By-Geeky-Solutions/binary-brains.git
 ```  
 2️⃣ Set up the backend and frontend  
 3️⃣ Configure the database  
