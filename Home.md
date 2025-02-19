@@ -26,6 +26,7 @@ Our E-Commerce System is a web-based application that facilitates seamless onlin
 ```
 
 ## 👨‍💻 Team Members and Mentor
+**Binary-Brains **
 | Name            | Role         | GitHub Username  |
 |-----------------|--------------|------------------|
 | Md Emran Hossen | Team Leader  | [Md-EmranHossen](https://github.com/Md-EmranHossen) |
