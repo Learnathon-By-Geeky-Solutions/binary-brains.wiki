@@ -1,5 +1,5 @@
 
-## 🚀Features Of AmarTech E-Commerce System
+# 🚀Features Of AmarTech E-Commerce System
 
 AmarTech is a full-featured E-Commerce web application built using ASP.NET Core MVC and follows a Clean Architecture pattern. Below is a breakdown of all the key features it provides:
 
