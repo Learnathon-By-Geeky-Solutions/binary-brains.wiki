@@ -18,7 +18,7 @@ For a detailed guide on how to run AmarTech locally, please refer to our **[Inst
 
 ### 3. **Is there a demo version of AmarTech?**
 
-Yes! You can access a live demo of AmarTech here: [AmarTech Demo](https://chatgpt.com/c/6810c97c-255c-8011-bf2b-60429d9f1f67#). 
+Yes! You can access a live demo of AmarTech here: [AmarTech Demo](https://amartech.bsite.net/). 
 
 ---
 
