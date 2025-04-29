@@ -37,4 +37,4 @@
 AmarTech may be a learning-focused project, but it includes **all the core elements** required for a practical e-commerce platform and is a strong foundation for future expansion.
 
 ## 💡 Next Steps
-Ready to get started? Check out our [Installation Guide](link) to set up the project and start exploring the features!
+Ready to get started? Check out our [Installation Guide](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/installation-guide) to set up the project and start exploring the features!
