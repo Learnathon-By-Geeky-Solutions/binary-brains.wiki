@@ -1,86 +1,85 @@
-# Clean Architecture for ECommerceSystem
+# 📄 Architecture
 
-## Overview
+**AmarTech** is built using a modular and maintainable **Clean Architecture** approach. The solution is organized into clearly defined layers, each with its own responsibility, ensuring separation of concerns and promoting scalability, testability, and ease of maintenance.
 
-This project follows **Clean Architecture** principles to ensure separation of concerns, scalability, and maintainability. Clean Architecture promotes organizing the application into layers that isolate business logic from external concerns (e.g., UI, data storage).
+---
 
-The layers in the architecture are:
+### 🧱 Architectural Layers
 
-- **API**: The entry point for client communication.
-- **DataAccess**: Responsible for database interactions.
-- **Models**: Contains the data structures and domain models used across the application.
-- **Service**: Encapsulates the business logic.
-- **Utility**: Provides auxiliary services like configuration and external API communication.
+The project follows **Clean Architecture principles** with the following core layers:
 
-## Project Structure
+---
 
-### 1. `ECommerceSystem.API`
+#### 1. **AmarTech.Domain**
+- Contains all the **core business entities** (models) such as `Product`, `Order`, `ApplicationUser`, `Company`, etc.
+- No dependencies on any other project.
+- Acts as the heart of the application’s logic and data structures.
 
-- **Responsibility**: Contains the API controllers and routes that expose the application to the client.
-- **Technologies**: ASP.NET Core MVC.
-- **Key Features**:
-  - API controllers handle HTTP requests and responses.
-  - Integration with service layer to fetch or modify data.
+---
 
-### 2. `ECommerceSystem.DataAccess`
+#### 2. **AmarTech.Application**
+- Holds the **service interfaces** (`IService`) and **service implementations** that define the business logic.
+- Coordinates between the domain and infrastructure layers.
+- Example: ProductService handles logic before delegating to the repository.
 
-- **Responsibility**: Handles interaction with the database and external data sources.
-- **Technologies**: Entity Framework Core, SQL Server, or other database providers.
-- **Key Features**:
-  - Repository pattern for data access.
-  - Abstracts data access logic from the rest of the application.
+---
 
-### 3. `ECommerceSystem.Models`
+#### 3. **AmarTech.Infrastructure**
+- Responsible for **data access** and **database operations** using Entity Framework Core.
+- Implements repository patterns (`IRepository`, `Repository`) and database context (`ApplicationDbContext`).
+- Also includes **DbInitializer** to seed initial data.
 
-- **Responsibility**: Contains the domain models and data transfer objects (DTOs) used across layers.
-- **Key Features**:
-  - Entity models reflect the business domain.
-  - DTOs for structured data transfer between layers.
+---
 
-### 4. `ECommerceSystem.Service`
+#### 4. **AmarTech.Web**
+- This is the **presentation layer**, built using **ASP.NET Core MVC** with Razor Views (`.cshtml`).
+- Handles user interaction, routing, and UI rendering.
+- Organized into areas:
+  - **Admin** – For administrators to manage companies, products, categories, and orders.
+  - **Customer** – For regular users to register, log in, browse products, and place orders.
+- Also contains:
+  - **Identity configuration**
+  - **AppSettings.json**
+  - **Startup/Program.cs**
 
-- **Responsibility**: Contains business logic and services that interact with data and models.
-- **Technologies**: C#, .NET Core.
-- **Key Features**:
-  - Business logic that doesn’t belong in the controllers or data access layer.
-  - Interacts with the `DataAccess` and `Models` layers.
+---
 
-### 5. `ECommerceSystem.Utility`
+#### 5. **AmarTech.Test**
+- Contains **unit tests** written using **xUnit** and **Moq**.
+- Ensures code reliability and validates service logic and repository behaviors.
 
-- **Responsibility**: Contains utility classes and services, such as configuration or external API bindings.
-- **Key Features**:
-  - Provides auxiliary services like Stripe API key configuration, logging, and settings management.
+---
 
-## Layers Interaction
+### 🔁 Data Flow
 
-1. **API Layer** interacts with the **Service Layer** to perform operations like data retrieval and business logic execution.
-2. The **Service Layer** communicates with the **DataAccess Layer** for database operations.
-3. **Models** are used throughout the layers to ensure data consistency and to represent the application’s business domain.
-4. **Utility Layer** provides external service bindings and helps the other layers with configuration settings or utilities.
+```
+Controller (Web) ➡ Service Layer (Application) ➡ Repository (Infrastructure) ➡ Database
+```
 
-## Benefits of Clean Architecture
+- Controllers handle HTTP requests and delegate logic to services.
+- Services contain business logic and coordinate with repositories.
+- Repositories handle data operations through Entity Framework Core.
 
-- **Separation of Concerns**: Each layer has a single responsibility and does not depend on external concerns.
-- **Scalability**: Layers are loosely coupled, making it easier to scale the application.
-- **Testability**: Each layer is isolated, which makes unit testing easier.
-- **Maintainability**: Code is more maintainable as each layer has a defined responsibility.
+---
 
-## Dependencies
+### ⚙️ Tools & Technologies Used
 
-The project depends on several NuGet packages to support the various layers:
+- **ASP.NET Core MVC**
+- **Entity Framework Core**
+- **SQL Server**
+- **Bootstrap & JavaScript**
+- **Stripe API (for payments)**
+- **xUnit & Moq (for testing)**
 
-- **ASP.NET Core MVC** for the API layer.
-- **Entity Framework Core** for database access.
-- **SonarCloud** for static code analysis to maintain code quality.
+---
+### 🚀 Live Demo (Code)
 
-## Recent Changes
+You can explore the full project structure and codebase on GitHub:
 
-- **1 hour ago**: `ECommerceSystem.API` - Resolved conflicts by favoring bugfix changes.
-- **13 hours ago**: `ECommerceSystem.DataAccess` - Fixed code smells and warnings from SonarCloud.
-- **4 hours ago**: `ECommerceSystem.Models` - Fixed all outstanding issues across the service layer.
-- **3 hours ago**: `ECommerceSystem.Service` - Resolved SonarCloud issues for code quality and maintainability.
-- **Last week**: `ECommerceSystem.Utility` - Added `StripeSettings` class for Stripe API key configuration.
+🔗 **GitHub Repository**: [AmarTech Structure](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/tree/main/Src/ECommerceSystem)
 
-## Conclusion
 
-This Clean Architecture setup aims to provide a well-organized, maintainable, and scalable foundation for the ECommerceSystem project. By following this structure, we ensure a clear separation of concerns, which simplifies testing, debugging, and future development.
+
+This layered architecture ensures the application is **modular, loosely coupled**, and easy to maintain or extend. It’s ideal for demonstrating professional project structure in academic and production-level software development.
+
+### 
