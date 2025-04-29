@@ -24,12 +24,12 @@
 <h2>👨‍💻 Team Members and Mentor</h2>
 <p><strong>Team: binary-brains</strong></p>
 
-Name | Role | GitHub Username
--- | -- | --
-Md Emran Hossen | Team Leader | Md-EmranHossen
-Md Rifatul | Member | md-rifatul
-FI Pranto | Member | FI-Pranto
-Mashrief Bin Zulfiquer | Mentor | mashrief
+| Name                   | Role        | GitHub Profile                                     |
+|------------------------|-------------|---------------------------------------------------|
+| Md Emran Hossen        | Team Leader | [Md-EmranHossen](https://github.com/Md-EmranHossen) |
+| Md Rifatul             | Member      | [md-rifatul](https://github.com/md-rifatul)         |
+| FI Pranto              | Member      | [FI-Pranto](https://github.com/FI-Pranto)           |
+| Mashrief Bin Zulfiquer | Mentor      | [mashrief](https://github.com/mashrief)             |
 
 
 <h2>📌 How to Get Started</h2>
