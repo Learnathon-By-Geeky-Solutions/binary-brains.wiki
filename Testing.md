@@ -32,7 +32,7 @@ The `AmarTech.Test` project includes unit and integration tests across different
 
 ### ✅ Code Coverage
 
-- The test suite currently covers **approximately 90%** of the entire project’s codebase, ensuring high reliability and maintainability.
+- The test suite currently covers **more than 90%** of the entire project’s codebase, ensuring high reliability and maintainability.
 
 ---
 
