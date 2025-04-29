@@ -1,4 +1,4 @@
-# 👋 Project Overview
+# 👋 Introduction Of AmarTech
 
 **AmarTech** is a feature-rich **E-Commerce Web Application** built using **ASP.NET Core MVC** that demonstrates the essential components of a modern online store. Designed as a learning project for educational purposes, it follows clean architecture principles and showcases how to build a maintainable, scalable system from the ground up.
 
