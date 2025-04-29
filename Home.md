@@ -39,11 +39,11 @@ Mashrief Bin Zulfiquer | Mentor | mashrief
 <p>2️⃣ Set up the backend (ASP.NET Core MVC)<br>
 3️⃣ Configure the SQL Server database<br>
 4️⃣ Run the project locally</p>
-<p>🔧 For full setup instructions, see the <a href="https://claude.ai/chat/link-to-installation-guide">Installation Guide</a>.</p>
+<p>🔧 For full setup instructions, see the <a href="https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/installation-guide">Installation Guide</a>.</p>
 <h2>📜 Documentation Links</h2>
-<p>📖 <a href="https://claude.ai/chat/link">Installation Guide</a><br>
-📖 <a href="https://claude.ai/chat/link">API Documentation</a><br>
-📖 <a href="https://claude.ai/chat/link">Database Design</a><br>
-📖 <a href="https://claude.ai/chat/link">UI/UX Design</a></p></body></html><!--EndFragment-->
+<p>📖 <a href="https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/installation-guide">Installation Guide</a><br>
+📖 <a href="https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/api-documentation">API Documentation</a><br>
+📖 <a href="https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/database-design">Database Design</a><br>
+📖 <a href="https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/wiki/ui-ux-design">UI/UX Design</a></p></body></html><!--EndFragment-->
 </body>
 </html>
