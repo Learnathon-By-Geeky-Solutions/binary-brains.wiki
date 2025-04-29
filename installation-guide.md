@@ -1,5 +1,5 @@
 
-## Getting Started
+# Getting Started
 
 Follow these steps to set up and run the AmarTech E-Commerce System locally:
 
