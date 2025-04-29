@@ -11,16 +11,17 @@
 ✅ <strong>Order Tracking</strong> – Customers can view their order history and current status<br>
 ✅ <strong>Secure Payments</strong> – Integrated with <strong>Stripe</strong> for fast and safe transactions<br>
 ✅ <strong>Admin Dashboard</strong> – View user list, product inventory, and total order count</p>
-<h2>🏗️ Tech Stack</h2>
-<ul>
-<li><strong>Backend:</strong> ASP.NET Core MVC</li>
-<li><strong>Frontend:</strong> Razor Pages (CSHTML), Bootstrap, JavaScript</li>
-<li><strong>Database:</strong> SQL Server using Entity Framework Core</li>
-<li><strong>Authentication:</strong> ASP.NET Core Identity Framework</li>
-<li><strong>Payment Gateway:</strong> Stripe</li>
-<li><strong>Architecture:</strong> Clean Architecture (Domain, Application, Infrastructure, Web)</li>
-<li><strong>Testing:</strong> xUnit, Moq</li>
-</ul>
+
+## 🏗️ Technologies Used
+
+- **ASP.NET Core MVC** – Web application framework.  
+- **Entity Framework Core** – ORM for database interaction.  
+- **ASP.NET Core Identity** – For authentication, authorization, and user management.  
+- **Clean Architecture** – For maintainable and testable code structure.  
+- **Bootstrap & CSS** – For responsive and modern UI design.  
+- **JavaScript (JS)** – For dynamic client-side interactions.  
+- **Stripe API** – Integrated payment gateway for secure transactions.  
+- **Facebook OAuth** – (Partially implemented) for optional social login integration.
 <h2>👨‍💻 Team Members and Mentor</h2>
 <p><strong>Team: binary-brains</strong></p>
 
