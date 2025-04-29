@@ -1,42 +1,40 @@
-## Welcome to the Binary-Brains E-Commerce System!
+# 👋 Introduction
 
-The **Binary-Brains E-Commerce System** is a feature-rich online shopping platform developed as part of Learnathon 3.0. Our goal is to provide a seamless and user-friendly shopping experience while ensuring secure transactions and efficient product management.
-
-## 🎯 Purpose
-This system is designed to help businesses sell products online with ease. Users can browse products, add them to their cart, complete secure transactions, and track their orders, while administrators can manage inventory, user accounts, and sales data efficiently.
-
-## 🚀 Key Objectives
-- Develop a scalable and robust **E-Commerce System** using **.NET**.
-- Provide **secure authentication and user management**.
-- Enable **seamless shopping cart and checkout** processes.
-- Integrate **secure payment gateways** for transactions.
-- Build an **intuitive and responsive user interface**.
-- Offer a comprehensive **admin dashboard** for store management.
-
-## 🏗️ Project Scope
-The system will include the following key modules:
-1. **User Management** – Registration, login, and profile management.
-2. **Product Catalog** – Browsing, searching, and filtering products.
-3. **Shopping Cart & Checkout** – Adding items, applying discounts, and payment processing.
-4. **Order Management** – Viewing order history and tracking orders.
-5. **Admin Panel** – Managing products, users, and orders.
-
-## 🛠️ Technologies Used
-- **Backend:** ASP.NET Core
-- **Frontend:** React.js
-- **Database:** SQL Server
-- **Authentication:** Identity Framework
-- **Payment Integration:** PayPal
-
-## 📌 Why Choose Our E-Commerce System?
-✅ **Scalability:** Designed to handle a growing number of users and products.
-✅ **Security:** Implements best practices for data protection and secure transactions.
-✅ **Performance:** Optimized for fast loading and smooth user experience.
-✅ **User-Friendly:** Intuitive UI/UX for both customers and administrators.
-
-## 💡 Next Steps
-Ready to get started? Check out our [Installation Guide](link) to set up the project and start exploring the features!
+**AmarTech** is a feature-rich **E-Commerce Web Application** built using **ASP.NET Core MVC** that demonstrates the essential components of a modern online store. Designed as a learning project for educational purposes, it follows clean architecture principles and showcases how to build a maintainable, scalable system from the ground up.
 
 ---
 
-For further details, refer to our [Project Wiki](link) or contribute by following our [Contribution Guide](link).
+### 🎯 Project Objectives
+
+- Apply industry-standard practices using ASP.NET Core MVC.
+- Build a complete e-commerce system with real-world functionalities.
+- Demonstrate how to implement **authentication**, **authorization**, **payment integration**, and **modular architecture**.
+- Learn and apply CRUD operations, relationships, and role-based features.
+
+---
+
+### 👤 User Roles
+
+- **Customers** – Can register, browse products, manage their cart, place orders, and track order history.
+- **Administrators** – Can manage users, products, companies, categories, and monitor orders.
+
+---
+
+### 🧩 Key Features
+
+- 🔐 User registration and login with ASP.NET Identity
+- 🛍️ Product and Category management
+- 🏢 Company Management with 30-day delayed payment support
+- 🛒 Shopping cart and secure checkout
+- 🔍 Search functionality and pagination
+- 💳 Stripe payment gateway integration
+- 📦 Order tracking and order history
+- 📊 Admin dashboard (minimal for now, but functional)
+- 🧪 xUnit test coverage for core components
+
+---
+
+AmarTech may be a learning-focused project, but it includes **all the core elements** required for a practical e-commerce platform and is a strong foundation for future expansion.
+
+## 💡 Next Steps
+Ready to get started? Check out our [Installation Guide](link) to set up the project and start exploring the features!
