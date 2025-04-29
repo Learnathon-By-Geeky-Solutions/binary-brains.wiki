@@ -1,4 +1,4 @@
-# 📄 Architecture
+# 📄 Architecture Of AmarTech
 
 **AmarTech** is built using a modular and maintainable **Clean Architecture** approach. The solution is organized into clearly defined layers, each with its own responsibility, ensuring separation of concerns and promoting scalability, testability, and ease of maintenance.
 
