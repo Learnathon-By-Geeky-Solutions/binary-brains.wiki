@@ -7,7 +7,7 @@
 - ✨ **[Features](features)** 
 - 🛠️ **[Installation Guide](installation-guide)**
 - 🗄️ **[Database Design](database-design)**
-- 📝 **[System Design](System Design)**
+- 📝 **[System Design](system-design)**
 - 🎨 **[UI UX Design](ui-ux-design)**
 - 🧪 **[Testing](testing)**
 - 🖥️ **[Deployment Guide](development-guide)**
