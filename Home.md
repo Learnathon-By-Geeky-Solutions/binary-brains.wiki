@@ -33,6 +33,46 @@
 | Mashrief Bin Zulfiquer | Mentor      | [mashrief](https://github.com/mashrief)             |
 
 
+## 📁 Repository Structure
+
+```
+Src/
+└── ECommerceSystem/
+    ├── AmarTech.Application/
+    │   ├── Contract/
+    │   └── Services/
+    │
+    ├── AmarTech.Domain/
+    │   └── Entities/
+    │
+    ├── AmarTech.Infrastructure/
+    │   ├── Data/
+    │   ├── DbInitializer/
+    │   ├── Migrations/
+    │   └── Repository/
+    │
+    ├── AmarTech.Web/
+    │   ├── Areas/
+    │   │   ├── Admin/
+    │   │   │   ├── Controllers/
+    │   │   │   └── Views/
+    │   │   ├── Customer/
+    │   │   │   ├── Controllers/
+    │   │   │   └── Views/
+    │   │   └── Identity/
+    │   │       └── Pages/
+    │   ├── Views/
+    │   ├── wwwroot/
+    │   └── Properties/
+    │
+    ├── AmarTech.Test/
+    │   ├── ControllerTests/
+    │   ├── RepositoryTests/
+    │   └── ServiceTests/
+    │
+    └── ECommerceSystem.sln
+```
+
 <h2>📌 How to Get Started</h2>
 <p>1️⃣ Clone the repository</p>
 <pre><code class="language-bash">git clone https://github.com/Learnathon-By-Geeky-Solutions/binary-brains.git
