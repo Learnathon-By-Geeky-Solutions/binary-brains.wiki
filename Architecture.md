@@ -6,7 +6,13 @@
 
 ### 🧱 Architectural Layers
 
-The project follows **Clean Architecture principles** with the following core layers:
+<div align="center">
+
+![Clean Architecture Diagram](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/blob/update_README-File/Src/ECommerceSystem/AmarTech.Web/wwwroot/images/CleanArchitecture.jpg?raw=true)
+
+</div>
+
+**Clean Architecture** with layers: `Domain`, `Application`, `Infrastructure`, `Web`, and `Test`.
 
 ---
 
