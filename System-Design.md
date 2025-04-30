@@ -1,39 +1,32 @@
+# **System Design – AmarTech E-Commerce System**
+
+This page showcases the system's design and flow with diagrams that represent key aspects of the system.
+
+## **1. System Architecture**
+
+![image](https://github.com/user-attachments/assets/0223e5ee-924d-40cd-8a57-3c4ab65af32d)
+
+---
+
+## **2. Use Case Diagram**
+<div align="center">
+
+![image](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/blob/main/docs/Others%20Images/Use%20Case%20Diagram.drawio.png?raw=true)
+</div>
+
+---
+
+## **3. Activity Diagram**
+<div align="center">
+
+![image](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/blob/main/docs/Others%20Images/Activity_diagram.png?raw=true)
+</div>
+
+---
+
+
+
 
 ## **Controller Responsibilities – AmarTech System**
 
-#### **1. UserController**
-- Validates user registration and profile updates.
-- Allows users to update their own profile only.
-- Admins can assign roles and delete any user.
-- Email and phone number must be validated.
-
-#### **2. OrderController**
-- Customers place orders using items from their cart.
-- Admins can view and update all order statuses (e.g., confirmed, shipped, delivered).
-- Provides order tracking for users.
-
-#### **3. ProductController**
-- Only Admin users can add, update, or delete products.
-- Validates product data (name, description, price, stock).
-- Supports pagination for listing large product sets.
-
-#### **4. CategoryController**
-- Only Admins can create, edit, and delete categories.
-- Prevents deletion of categories linked to existing products.
-
-#### **5. DashboardController**
-- Displays overall statistics (total users, orders, sales, etc.).
-- Typically used in the admin dashboard for quick system insights.
-
-#### **6. CompanyController**
-- Allows company registration.
-- Supports company-specific features such as delayed payment requests and order history viewing.
-- Admin can approve/reject company registrations.
-
-#### **7. CartController**
-- Users can add, update, or remove items in their cart.
-- Validates stock availability before adding items.
-
-#### **8. HomeController**
-- Manages homepage and public product browsing.
-- Allows access to featured items, categories, and product search.
+![image](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/blob/main/docs/Controller_Info.png?raw=true)
