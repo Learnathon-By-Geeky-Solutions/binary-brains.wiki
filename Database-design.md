@@ -1,171 +1,181 @@
-# Database Schema
+# 🗂️ Database Design Of AmarTech
 
-This document provides an overview of the database schema for the system, including tables, fields, and relationships.
+AmarTech utilizes a relational database design with Entity Framework Core to manage entities and enforce relationships. Below is an overview of the core data models used in the system:
 
+### 🧑 ApplicationUser (inherits from IdentityUser)
+- Stores user profile details including name, address, and associated company.
+- Linked to `Company` via `CompanyId`.
+- Supports role tracking via `Role` (non-persistent).
 
-## Schema Diagram
+### 🏢 Company
+- Holds company-specific information such as address, city, state, and phone.
+- Used for associating users with business accounts.
 
+### 📦 Product
+- Represents items for sale.
+- Linked to `Category` through `CategoryId`.
+- Stores stock, discount, and audit metadata (created/updated).
 
+### 🗃️ Category
+- Classifies products.
+- Includes display order and audit metadata.
 
-![FISchema drawio (1)](https://github.com/user-attachments/assets/c5d7f775-4247-4d58-99d3-9a30af284ac7)
-<p align="center">Fig 1: Schema Diagram for E-Commerce Platform</p>
+### 🛒 ShoppingCart
+- Temporary cart for each `ApplicationUser`.
+- Tracks selected product and quantity before checkout.
 
-The diagram represents the database schema for an e-commerce system, illustrating key entities such as Users, Products, Orders, and Carts. It defines the relationships between these entities, ensuring efficient data management for handling user interactions, product inventory, and order processing.
+### 📑 OrderHeader
+- Stores high-level order data.
+- Includes user info, payment status, shipping, and billing address.
 
-## Tables and Fields
+### 📦 OrderDetail
+- Line-item detail for each order.
+- Links a specific product to an order with count and price.
 
-### 1. **User**
-Stores user details, including roles and statuses.
-
-| Field         | Type       | Description                          |
-|--------------|-----------|--------------------------------------|
-| `id`         | INT (PK)   | Unique identifier for the user       |
-| `name`       | VARCHAR    | Full name of the user               |
-| `email`      | VARCHAR    | Email address                        |
-| `phone`      | VARCHAR    | Contact number                      |
-| `gender`     | ENUM       | Gender of the user                  |
-| `role`       | ENUM       | Role type (e.g., Admin, Customer)   |
-| `isActive`   | BOOLEAN    | Status of the user                  |
-| `CreatedBy`  | INT (FK)   | ID of the creator                   |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation               |
-| `updatedBy`  | INT (FK)   | ID of the last updater              |
-| `updatedDate` | TIMESTAMP | Timestamp of last update            |
 
 ---
 
-### 2. **Address**
-Stores user addresses for shipping and billing purposes.
+## 🔗 Database Relationships Overview
 
-| Field         | Type       | Description                           |
-|--------------|-----------|---------------------------------------|
-| `id`         | INT (PK)   | Unique identifier for the address     |
-| `userId`     | INT (FK)   | Foreign key referencing the User table |
-| `streetAddress` | VARCHAR | Street address details                |
-| `city`       | VARCHAR    | City name                              |
-| `state`      | VARCHAR    | State name                             |
-| `country`    | VARCHAR    | Country name                           |
-| `zip`        | VARCHAR    | Postal code                           |
-| `type`       | ENUM       | Address type (e.g., Billing, Shipping) |
-| `isActive`   | BOOLEAN    | Status of the address                 |
-| `CreatedBy`  | INT (FK)   | ID of the creator                     |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation                 |
-| `updatedBy`  | INT (FK)   | ID of the last updater                |
-| `updatedDate` | TIMESTAMP | Timestamp of last update              |
+### 1. **ApplicationUser ↔ Company**  
+- **Type**: Optional One-to-One  
+- **Foreign Key**: `ApplicationUser.CompanyId` → `Company.Id`  
+- **Details**: A user may or may not belong to a company.  
 
 ---
 
-### 3. **Product**
-Stores product details, including categories and stock availability.
-
-| Field         | Type       | Description                           |
-|--------------|-----------|---------------------------------------|
-| `id`         | INT (PK)   | Unique identifier for the product     |
-| `name`       | VARCHAR    | Product name                          |
-| `imageUrl`   | VARCHAR    | URL of the product image              |
-| `price`      | DECIMAL    | Price of the product                  |
-| `unitOfMeasurementId` | INT (FK) | Foreign key referencing UnitOfMeasurement |
-| `CategoryId` | INT (FK)   | Foreign key referencing Category      |
-| `stockQuantity` | INT     | Quantity in stock                     |
-| `discountAmount` | DECIMAL | Discount amount applicable           |
-| `isActive`   | BOOLEAN    | Status of the product                 |
-| `CreatedBy`  | INT (FK)   | ID of the creator                     |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation                 |
-| `updatedBy`  | INT (FK)   | ID of the last updater                |
-| `updatedDate` | TIMESTAMP | Timestamp of last update              |
+### 2. **ApplicationUser ↔ OrderHeader**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `OrderHeader.ApplicationUserId` → `ApplicationUser.Id`  
+- **Details**: One user can place multiple orders.  
 
 ---
 
-### 4. **Category**
-Defines product categories.
-
-| Field         | Type       | Description                    |
-|--------------|-----------|--------------------------------|
-| `id`        | INT (PK)  | Unique identifier for category |
-| `name`      | VARCHAR   | Category name                  |
-| `isActive`  | BOOLEAN   | Status of the category         |
-| `CreatedBy` | INT (FK)  | ID of the creator              |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation        |
-| `updatedBy` | INT (FK)  | ID of the last updater         |
-| `updatedDate` | TIMESTAMP | Timestamp of last update      |
+### 3. **ApplicationUser ↔ ShoppingCart**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `ShoppingCart.ApplicationUserId` → `ApplicationUser.Id`  
+- **Details**: A user can have multiple items in their cart.  
 
 ---
 
-### 5. **UnitOfMeasurement (UOM)**
-Defines units for measuring products.
-
-| Field        | Type      | Description                    |
-|-------------|----------|--------------------------------|
-| `id`       | INT (PK) | Unique identifier for the unit  |
-| `name`     | VARCHAR  | Unit name (e.g., kg, liter)     |
-| `value`    | VARCHAR  | Unit value                      |
-| `isActive` | BOOLEAN  | Status of the unit             |
-| `CreatedBy` | INT (FK) | ID of the creator              |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation      |
-| `updatedBy` | INT (FK) | ID of the last updater         |
-| `updatedDate` | TIMESTAMP | Timestamp of last update    |
+### 4. **Category ↔ Product**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `Product.CategoryId` → `Category.Id`  
+- **Details**: Each product belongs to one category.  
 
 ---
 
-### 6. **OrderProduct**
-Stores product details within an order.
-
-| Field         | Type       | Description                              |
-|--------------|-----------|------------------------------------------|
-| `id`         | INT (PK)  | Unique identifier for the mapping         |
-| `productId`  | INT (FK)  | Foreign key referencing Product table     |
-| `orderId`    | INT (FK)  | Foreign key referencing Order table       |
-| `quantity`   | INT       | Quantity of product in the order         |
-| `price`      | DECIMAL   | Price of the product                     |
-| `discountAmount` | DECIMAL | Discount amount applied             |
-| `totalPrice` | DECIMAL   | Total price after discount              |
-| `isActive`   | BOOLEAN   | Status of the mapping                    |
-| `CreatedBy`  | INT (FK)  | ID of the creator                        |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation               |
-| `updatedBy`  | INT (FK)  | ID of the last updater                   |
-| `updatedDate` | TIMESTAMP | Timestamp of last update             |
+### 5. **Product ↔ ShoppingCart**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `ShoppingCart.ProductId` → `Product.Id`  
+- **Details**: A product can exist in many users' carts.  
 
 ---
 
-### 7. **Order**
-Stores order details, including total price and order status.
-
-| Field         | Type       | Description                            |
-|--------------|-----------|----------------------------------------|
-| `id`        | INT (PK)  | Unique identifier for the order         |
-| `userId`    | INT (FK)  | Foreign key referencing User table      |
-| `stageId`   | INT       | Current stage of the order              |
-| `totalAmount` | DECIMAL  | Total amount of the order              |
-| `ShippingAmount` | DECIMAL | Shipping charges                    |
-| `isActive`  | BOOLEAN   | Status of the order                    |
-| `CreatedBy` | INT (FK)  | ID of the creator                      |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation               |
-| `updatedBy` | INT (FK)  | ID of the last updater                 |
-| `updatedDate` | TIMESTAMP | Timestamp of last update             |
+### 6. **OrderHeader ↔ OrderDetail**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `OrderDetail.OrderHeaderId` → `OrderHeader.Id`  
+- **Details**: Each order can contain multiple order details (products).  
 
 ---
 
-### 8. **Cart**
-Stores cart details for each user.
-
-| Field         | Type      | Description                          |
-|--------------|----------|--------------------------------------|
-| `id`        | INT (PK) | Unique identifier for the cart      |
-| `userId`    | INT (FK) | Foreign key referencing User table  |
-| `productId` | INT (FK) | Foreign key referencing Product table |
-| `quantity`  | INT      | Quantity of the product in the cart |
-| `totalPrice` | DECIMAL | Total price for the cart items     |
-| `discountAmount` | DECIMAL | Discount applied               |
-| `isActive`  | BOOLEAN  | Status of the cart                  |
-| `CreatedBy` | INT (FK) | ID of the creator                   |
-| `CreatedDate` | TIMESTAMP | Timestamp of creation            |
-| `updatedBy` | INT (FK) | ID of the last updater              |
-| `updatedDate` | TIMESTAMP | Timestamp of last update         |
-
----
+### 7. **Product ↔ OrderDetail**  
+- **Type**: One-to-Many  
+- **Foreign Key**: `OrderDetail.ProductId` → `Product.Id`  
+- **Details**: A product can appear in multiple orders.  
 
 
-### Thank you for Reading our database design wiki ☺️
+# 📦 2️⃣ Database Schema
 
+## 🔐 ApplicationUser Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | VARCHAR(450)  | Primary Key, unique identifier for each user.    |
+| Name            | VARCHAR       | Full name of the user.                           |
+| StreetAddress   | VARCHAR       | Optional street address.                         |
+| City            | VARCHAR       | Optional city name.                              |
+| State           | VARCHAR       | Optional state name.                             |
+| PostalCode      | VARCHAR       | Optional postal/ZIP code.                        |
+| CompanyId       | INT           | Foreign key linking to Company.                  |
+| Role            | VARCHAR       | Not mapped. Used internally to store user role.  |
 
+## 🏢 Company Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| Name            | VARCHAR       | Name of the company.                             |
+| StreetAddress   | VARCHAR       | Company's street address.                        |
+| City            | VARCHAR       | City location of the company.                    |
+| State           | VARCHAR       | State location of the company.                   |
+| PostalCode      | VARCHAR       | Postal code of the company.                      |
+| PhoneNumber     | VARCHAR       | Contact phone number (BD format).                |
 
+## 🗂️ Category Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| Name            | VARCHAR(30)   | Name of the category.                            |
+| DisplayOrder    | INT           | Order in which category is displayed.            |
+| IsActive        | BOOLEAN       | Whether category is active.                      |
+| CreatedBy       | VARCHAR       | User who created the category.                   |
+| CreatedDate     | DATETIME      | Date of creation.                                |
+| UpdatedBy       | VARCHAR       | User who last updated.                           |
+| UpdatedDate     | DATETIME      | Date of last update.                             |
 
+## 📦 Product Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| Title           | VARCHAR       | Product title.                                   |
+| Description     | VARCHAR(1000) | Description of the product.                      |
+| ImageUrl        | VARCHAR       | Image URL.                                       |
+| Price           | DECIMAL       | Price of the product.                            |
+| CategoryId      | INT           | Foreign key linking to Category.                 |
+| StockQuantity   | INT           | Available quantity.                              |
+| DiscountAmount  | DECIMAL       | Discount on product.                             |
+| IsActive        | BOOLEAN       | Whether product is available.                    |
+| CreatedBy       | VARCHAR       | Created by user.                                 |
+| CreatedDate     | DATETIME      | Date created.                                    |
+| UpdatedBy       | VARCHAR       | Updated by user.                                 |
+| UpdatedDate     | DATETIME      | Date updated.                                    |
+
+## 🧾 OrderHeader Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| ApplicationUserId | VARCHAR(450)| Foreign key to ApplicationUser.                  |
+| OrderDate       | DATETIME      | Date of order.                                   |
+| ShippingDate    | DATETIME      | Date of shipping.                                |
+| OrderTotal      | DOUBLE         | Total amount.                                    |
+| OrderStatus     | VARCHAR       | Current order status.                            |
+| PaymentStatus   | VARCHAR       | Payment status.                                  |
+| TrackingNumber  | VARCHAR       | Courier tracking number.                         |
+| Carrier         | VARCHAR       | Shipping carrier.                                |
+| PaymentDate     | DATETIME      | Date of payment.                                 |
+| PaymentDueDate  | DATE          | Due date for payment.                            |
+| SessionId       | VARCHAR       | Stripe session ID.                               |
+| PaymentIntentId | VARCHAR       | Stripe payment intent.                           |
+| PhoneNumber     | VARCHAR       | Shipping contact number.                         |
+| StreetAddress   | VARCHAR       | Shipping address.                                |
+| City            | VARCHAR       | City for shipping.                               |
+| State           | VARCHAR       | State for shipping.                              |
+| PostalCode      | VARCHAR       | Postal code.                                     |
+| Name            | VARCHAR       | Recipient's name.                                |
+
+## 🧾 OrderDetail Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| OrderHeaderId   | INT           | Foreign key to OrderHeader.                      |
+| ProductId       | INT           | Foreign key to Product.                          |
+| Count           | INT           | Number of units ordered.                         |
+| Price           | DOUBLE         | Price per unit at the time of order.             |
+
+## 🛒 ShoppingCart Table
+| Column Name     | Data Type     | Description                                      |
+|------------------|----------------|--------------------------------------------------|
+| Id              | INT           | Primary Key.                                     |
+| ProductId       | INT           | Foreign key to Product.                          |
+| Count           | INT           | Quantity in cart.                                |
+| ApplicationUserId | VARCHAR(450)| Foreign key to ApplicationUser.                  |
+| Price           | DOUBLE       | Computed (not mapped) price.                     |
