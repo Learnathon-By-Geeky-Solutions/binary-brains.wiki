@@ -70,6 +70,8 @@ Controller (Web) ➡ Service Layer (Application) ➡ Repository (Infrastructure)
 - **Bootstrap & JavaScript**
 - **Stripe API (for payments)**
 - **xUnit & Moq (for testing)**
+- **ASP.NET Core Identity**
+- **Facebook OAuth**
 
 ---
 ### 🚀 Live Demo (Code)
