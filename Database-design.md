@@ -179,3 +179,5 @@ AmarTech utilizes a relational database design with Entity Framework Core to man
 | Count           | INT           | Quantity in cart.                                |
 | ApplicationUserId | VARCHAR(450)| Foreign key to ApplicationUser.                  |
 | Price           | DOUBLE       | Computed (not mapped) price.                     |
+
+### Thank you for reading our Database design wiki page, Happy Coding 🤗
