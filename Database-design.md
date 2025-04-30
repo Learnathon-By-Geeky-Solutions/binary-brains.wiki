@@ -33,8 +33,7 @@ AmarTech utilizes a relational database design with Entity Framework Core to man
 - Links a specific product to an order with count and price.
 
 ## ER Diagram Of AmarTech
-
-
+![Database Image](https://github.com/Learnathon-By-Geeky-Solutions/binary-brains/blob/develop/docs/Others%20Images/Database.jpg?raw=true)
 ---
 
 ## 🔗 Database Relationships Overview
