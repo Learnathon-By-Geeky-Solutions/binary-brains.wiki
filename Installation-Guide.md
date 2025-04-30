@@ -71,6 +71,16 @@ Once the application is running, open your browser and go to:
 ```
 https://localhost:5001
 ```
+### 8. Tools & Technologies Used
+
+- **ASP.NET Core MVC**
+- **ASP.NET Core Identity**
+- **Entity Framework Core**
+- **SQL Server**
+- **Bootstrap & JavaScript**
+- **Stripe API (for payments)**
+- **xUnit & Moq (for testing)**
+- **Facebook OAuth**
 
 You can start using the application by registering as a user or logging in as an admin to manage products and orders.
 
