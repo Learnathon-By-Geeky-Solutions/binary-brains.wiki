@@ -65,12 +65,12 @@ Controller (Web) ➡ Service Layer (Application) ➡ Repository (Infrastructure)
 ### ⚙️ Tools & Technologies Used
 
 - **ASP.NET Core MVC**
+- **ASP.NET Core Identity**
 - **Entity Framework Core**
 - **SQL Server**
 - **Bootstrap & JavaScript**
 - **Stripe API (for payments)**
 - **xUnit & Moq (for testing)**
-- **ASP.NET Core Identity**
 - **Facebook OAuth**
 
 ---
